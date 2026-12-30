@@ -1,3 +1,14 @@
+## 0.0.2 (2026-12-30)
+
+### Bug Fixes
+
+-  **deps**  update jackson monorepo to v2.23.1 ([e244c](https://github.com/Forsakringskassan/rimfrost-service-identity-openapi/commit/e244ce1c652de0a) renovate[bot])  
+-  **deps**  update jackson monorepo ([70ae0](https://github.com/Forsakringskassan/rimfrost-service-identity-openapi/commit/70ae076fdc302b7) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([8a3b5](https://github.com/Forsakringskassan/rimfrost-service-identity-openapi/commit/8a3b594b2117072) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([bc41a](https://github.com/Forsakringskassan/rimfrost-service-identity-openapi/commit/bc41a5e2d900bf8) renovate[bot])  
 ## 0.0.1 (2026-10-26)
 
 ### Bug Fixes
